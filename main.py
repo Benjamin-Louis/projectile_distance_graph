@@ -250,7 +250,7 @@ def get_mass(state: State, measurement: str="", drag_coefficient: str="", fronta
         state.current_projectile.radius = float(measurement)
         if state.current_projectile.radius <= 0.0:
             return Page(state, [
-                Header("Invalid Test"),
+                change_color(Header("Invalid Test"),"red"),
                 "Radius Must be Positive\n",
                 Button("Home", "index"),
             ])
